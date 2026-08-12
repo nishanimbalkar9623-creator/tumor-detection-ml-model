@@ -1,0 +1,13 @@
+﻿brain_tumor_dataset/
+runs/
+yolo11n.pt
+yolo11n-cls.pt
+train.cache
+val.cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+uploads/
+.env
+.ipynb_checkpoints/
