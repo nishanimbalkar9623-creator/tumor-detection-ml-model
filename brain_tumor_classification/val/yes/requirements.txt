@@ -1,0 +1,6 @@
+ultralytics
+torch
+torchvision
+flask
+pillow
+numpy
